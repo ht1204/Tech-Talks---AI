@@ -1,6 +1,6 @@
 # Tech Talks - AI
 
-A curated collection of AI-focused tech talks, presentations, and hands-on workshops during job experiences. Designed to explain tech topics developers and sharing ideas spending a good time.
+A curated collection of AI-focused tech talks, presentations, and hands-on workshops during job experiences. Tech topics explanations for developers and non-devs and sharing ideas spending a good time.
 
 ---
 
