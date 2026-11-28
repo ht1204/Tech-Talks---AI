@@ -30,3 +30,12 @@ A curated collection of AI-focused tech talks, presentations, and hands-on works
 | 4 | Tokenization | [slides](./2.%20GFT%20-%20Tech%20Talks/4.%20Tokenization/Tokenization.pptx) |
 
 
+---
+
+### [3. Exporting Experts](./3.%20Exporting%20Experts/)
+
+
+| # | Topic | PDF | PPTX |
+|---|-------|-----|------|
+| 1 | Prompt Engineering | [slides](./3.%20Exporting%20Experts/1.%20Prompt%20Engineering/Prompt%20Engineering.pdf) · [advanced slides](./3.%20Exporting%20Experts/1.%20Prompt%20Engineering/Prompt_advanced_slides/Prompt_Engineering_ExportingExperts_TechTalk_1.pdf) | [slides](./3.%20Exporting%20Experts/1.%20Prompt%20Engineering/Prompt%20Engineering.pptx) · [advanced slides](./3.%20Exporting%20Experts/1.%20Prompt%20Engineering/Prompt_advanced_slides/Prompt_Engineering_ExportingExperts_TechTalk_1.pptx) |
+| 2 | Tokenization + RAG | [Tokenization](./3.%20Exporting%20Experts/2.%20Tokenization%20+%20RAG/Tokenization/Tokenization.pdf) · [RAG](./3.%20Exporting%20Experts/2.%20Tokenization%20+%20RAG/RAG/RAG.pdf) | [Tokenization](./3.%20Exporting%20Experts/2.%20Tokenization%20+%20RAG/Tokenization/Tokenization.pptx) · [RAG](./3.%20Exporting%20Experts/2.%20Tokenization%20+%20RAG/RAG/RAG.pptx) · [RAG talk](./3.%20Exporting%20Experts/2.%20Tokenization%20+%20RAG/RAG/RAG_TechTalk_ExportingExperts.pptx) |

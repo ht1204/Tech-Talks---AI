@@ -1,0 +1,24 @@
+{
+  "name": "rag-demo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Minimal Retrieval-Augmented Generation (RAG) system built with Node.js, Express, React and Ollama (local LLM), structured as an npm workspaces monorepo",
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n \"backend,frontend\" -c \"blue,green\" \"npm run dev --workspace @rag-demo/backend\" \"npm run dev --workspace @rag-demo/frontend\"",
+    "dev:backend": "npm run dev --workspace @rag-demo/backend",
+    "dev:frontend": "npm run dev --workspace @rag-demo/frontend",
+    "build": "npm run build --workspace @rag-demo/frontend",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "models:pull": "ollama pull nomic-embed-text && ollama pull qwen2.5:1.5b",
+    "models:warm": "node --env-file-if-exists=.env scripts/warmup.mjs",
+    "models:list": "ollama list"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

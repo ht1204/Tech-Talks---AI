@@ -27,3 +27,20 @@
 2. GFT - Tech Talks/4. Tokenization/llm-tokenization-demo/.env.local
 2. GFT - Tech Talks/4. Tokenization/llm-tokenization-demo/.env
 2. GFT - Tech Talks/4. Tokenization/PRESENTATION_GUIDE.md
+
+
+# 3. Exporting Experts - demo projects (RAG-demo, tokenizer-demo)
+3. Exporting Experts/2. Tokenization + RAG/RAG/RAG-demo/node_modules
+3. Exporting Experts/2. Tokenization + RAG/RAG/RAG-demo/apps/frontend/node_modules
+3. Exporting Experts/2. Tokenization + RAG/RAG/RAG-demo/.env
+3. Exporting Experts/2. Tokenization + RAG/RAG/RAG-demo/package-lock.json
+3. Exporting Experts/2. Tokenization + RAG/RAG/RAG-demo/apps/frontend/dist
+3. Exporting Experts/2. Tokenization + RAG/RAG/RAG-demo/apps/backend/uploads/*
+!3. Exporting Experts/2. Tokenization + RAG/RAG/RAG-demo/apps/backend/uploads/.gitkeep
+3. Exporting Experts/2. Tokenization + RAG/Tokenization/tokenizer-demo/node_modules
+3. Exporting Experts/2. Tokenization + RAG/Tokenization/tokenizer-demo/.next
+3. Exporting Experts/2. Tokenization + RAG/Tokenization/tokenizer-demo/package-lock.json
+3. Exporting Experts/2. Tokenization + RAG/Tokenization/tokenizer-demo/tsconfig.tsbuildinfo
+3. Exporting Experts/2. Tokenization + RAG/Tokenization/tokenizer-demo/next-env.d.ts
+3. Exporting Experts/2. Tokenization + RAG/Tokenization/tokenizer-demo/.env
+3. Exporting Experts/2. Tokenization + RAG/Tokenization/tokenizer-demo/.env.local
