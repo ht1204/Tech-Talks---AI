@@ -1,0 +1,28 @@
+{
+  "name": "mcp-server-demo",
+  "version": "1.0.0",
+  "description": "Small MCP server demo with mock and real tools, consumed by AI agents (Claude Code, opencode, ...)",
+  "type": "module",
+  "bin": {
+    "mcp-server-demo": "dist/index.js"
+  },
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "smoke": "node scripts/smoke-test.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "tsx": "^4.23.15",
+    "typescript": "^5.7.0"
+  }
+}
