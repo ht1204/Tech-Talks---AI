@@ -54,7 +54,6 @@ export const invokeSkillReal = async (skill, input) => {
     body: JSON.stringify({
       skill,
       input,
-      model: API_CONFIG.model,
       max_tokens: API_CONFIG.maxTokens
     })
   });
@@ -66,5 +65,6 @@ export const invokeSkillReal = async (skill, input) => {
     throw new Error(message);
   }
 
-  return data.content?.[0]?.text || data.text || 'No response from skill.';
+  const textBlock = data.content?.find((block) => block.type === 'text');
+  return textBlock?.text || data.text || 'No response from skill.';
 };

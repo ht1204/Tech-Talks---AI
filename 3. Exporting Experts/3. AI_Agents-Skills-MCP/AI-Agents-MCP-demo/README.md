@@ -286,18 +286,15 @@ Auto-scrolls to bottom when dependency changes.
 
 ### Changing AI Model
 
-Edit `src/constants/agentConstants.js`:
-```javascript
-export const API_CONFIG = {
-  MODEL: 'claude-sonnet-4-6', // Change this
-  MAX_TOKENS: 2000,
-  // ...
-}
+The model is owned by the proxy server — the frontend no longer sends it. Set `ANTHROPIC_MODEL` in `.env` and restart the server:
+
+```bash
+ANTHROPIC_MODEL=claude-sonnet-5-5
 ```
 
-Available models:
-- `claude-sonnet-4-6` (recommended)
-- `claude-sonnet-5`
+Defaults to `claude-sonnet-5-5` if unset. Available models:
+- `claude-sonnet-5-5` (recommended)
+- `claude-sonnet-4-6`
 - `claude-haiku-4-5-20251001`
 
 ### Styling

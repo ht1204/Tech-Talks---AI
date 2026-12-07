@@ -110,6 +110,5 @@ export const PHASE_CONFIGS = {
 export const API_CONFIG = {
   // Use proxy server to avoid CORS issues
   url: import.meta.env.VITE_API_URL || 'http://localhost:3001/api/chat',
-  model: 'claude-sonnet-4-6',
   maxTokens: 8000
 };

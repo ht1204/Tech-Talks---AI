@@ -16,7 +16,6 @@ export const sendMessageToAPI = async (messages) => {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
-        model: API_CONFIG.model,
         max_tokens: API_CONFIG.maxTokens,
         system: DEV_AGENT_SYSTEM_PROMPT,
         messages: messages.map(m => ({
@@ -27,7 +26,8 @@ export const sendMessageToAPI = async (messages) => {
     });
 
     const data = await response.json();
-    return data.content?.[0]?.text || 'Error processing request.';
+    const textBlock = data.content?.find((block) => block.type === 'text');
+    return textBlock?.text || 'Error processing request.';
   } catch (error) {
     console.error('API Error:', error);
     throw error;

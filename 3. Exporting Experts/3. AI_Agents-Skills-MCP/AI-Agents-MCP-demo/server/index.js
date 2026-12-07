@@ -24,6 +24,8 @@ const client = new Anthropic({
   apiKey: process.env.ANTHROPIC_API_KEY,
 });
 
+const DEFAULT_MODEL = process.env.ANTHROPIC_MODEL || 'claude-sonnet-5-5';
+
 // Health check endpoint
 app.get('/health', (req, res) => {
   const hasApiKey = !!process.env.ANTHROPIC_API_KEY;
@@ -40,7 +42,6 @@ app.post('/api/chat', async (req, res) => {
     const { 
       messages, 
       system, 
-      model = 'claude-sonnet-4-6', 
       max_tokens = 2000 
     } = req.body;
     
@@ -63,12 +64,13 @@ app.post('/api/chat', async (req, res) => {
       });
     }
     
-    console.log(`📨 Chat request received: ${messages.length} messages`);
+    console.log(`📨 Chat request received: ${messages.length} messages (model: ${DEFAULT_MODEL})`);
     
     // Call Anthropic API
     const message = await client.messages.create({
-      model,
+      model: DEFAULT_MODEL,
       max_tokens,
+      thinking: { type: 'between_tools' },
       system,
       messages
     });
@@ -105,7 +107,7 @@ app.post('/api/chat', async (req, res) => {
 // ---------------------------------------------------------------------------
 app.post('/api/skills/invoke', async (req, res) => {
   try {
-    const { skill, input, model = 'claude-sonnet-4-6', max_tokens = 2000 } = req.body;
+    const { skill, input, max_tokens = 2000 } = req.body;
 
     if (!skill || !input) {
       return res.status(400).json({ error: { message: 'skill and input are required', type: 'invalid_request' } });
@@ -129,8 +131,9 @@ app.post('/api/skills/invoke', async (req, res) => {
     ].join('\n');
 
     const message = await client.messages.create({
-      model,
+      model: DEFAULT_MODEL,
       max_tokens,
+      thinking: { type: 'between_tools' },
       system,
       messages: [{ role: 'user', content: input }]
     });
