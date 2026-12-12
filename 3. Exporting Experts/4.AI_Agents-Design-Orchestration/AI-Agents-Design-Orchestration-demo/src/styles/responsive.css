@@ -1,0 +1,74 @@
+/**
+ * Responsive rules - AI Agents: Design & Orchestration
+ * Breakpoints: desktop >= 1024px, tablet 768-1023px, mobile < 768px.
+ * The app is usable at every width: grids collapse, tabs scroll, diagrams scale.
+ */
+
+@media (max-width: 1023px) {
+  .split-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-header h2 { font-size: 18px; }
+  .section-header p { font-size: 12px; }
+}
+
+@media (max-width: 767px) {
+  html, body { font-size: 13px; }
+
+  .nav-row { padding: 0 10px; }
+
+  .nav-brand { padding: 8px 0; font-size: 13px; }
+  .nav-brand small { display: none; }
+
+  .nav-tab { padding: 12px 12px; font-size: 13px; gap: 6px; }
+  .nav-tab .tab-label { display: none; }
+  .nav-tab .tab-icon { font-size: 17px; }
+
+  .llm-bar { padding: 6px 10px 8px; gap: 8px; }
+  .llm-select { max-width: 150px; font-size: 12px; }
+  .llm-input { width: 130px; }
+  .llm-hint { display: none; }
+
+  .section-header { padding: 14px 14px; }
+  .section-body { padding: 14px 10px 24px; }
+
+  .subtabs { padding: 8px 10px; }
+  .subtab-btn { padding: 7px 12px; font-size: 12.5px; }
+
+  .card-grid { grid-template-columns: 1fr; }
+
+  .panel, .panel-deep { padding: 12px; }
+
+  .lifecycle { padding: 10px 8px 6px; }
+  .lifecycle-step { min-width: 48px; }
+  .lifecycle-step .lifecycle-dot { width: 28px; height: 28px; font-size: 13px; border-radius: 7px; }
+  .lifecycle-step .lifecycle-label { font-size: 9px; }
+
+  .btn { padding: 9px 16px; font-size: 12.5px; }
+
+  .trace-step { padding: 10px 11px; }
+  .trace-step-title { font-size: 12.5px; }
+
+  .md-body { font-size: 12.5px; }
+
+  .metrics-bar { gap: 6px; }
+  .metric-chip { padding: 6px 9px; }
+  .metric-chip .metric-value { font-size: 12px; }
+
+  .icon-card-icon { font-size: 22px; }
+
+  .footer { font-size: 11.5px; padding: 8px 10px; }
+}
+
+@media (max-width: 420px) {
+  .llm-bar-group { width: 100%; }
+  .llm-select { max-width: none; flex: 1; }
+  .mode-toggle { flex: 1; }
+  .mode-btn { flex: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pulse-dot, .canvas-edge.edge-flow, .hitl-panel, .spin { animation: none; }
+  .diagram-node rect, .diagram-edge, .canvas-agent rect { transition: none; }
+}

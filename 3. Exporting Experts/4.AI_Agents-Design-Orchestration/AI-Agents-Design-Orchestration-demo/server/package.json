@@ -1,0 +1,17 @@
+{
+  "name": "ai-agents-orchestration-server",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Multi-LLM proxy server for the AI Agents Design & Orchestration demo",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}

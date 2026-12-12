@@ -1,0 +1,14 @@
+# secrets
+.env
+
+# agent state / demo artifacts
+reports/
+*.bak
+
+# python
+__pycache__/
+.pytest_cache/
+
+# node
+node_modules/
+dist/
