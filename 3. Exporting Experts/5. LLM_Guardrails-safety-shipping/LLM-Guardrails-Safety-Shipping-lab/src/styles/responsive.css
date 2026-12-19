@@ -1,0 +1,56 @@
+/* ── Responsive rules ──────────────────────────────────────────────────── */
+
+/* ≤1023px: two-column workbenches collapse to one column */
+@media (max-width: 1023px) {
+  .split-grid, .split-grid-even { grid-template-columns: 1fr; }
+  .diff-grid { grid-template-columns: 1fr; }
+  .section-header { padding: 14px 16px; }
+  .header-title { font-size: 17px; }
+  .card-grid { grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr)); }
+}
+
+/* ≤767px: compact everything, tabs collapse to icons */
+@media (max-width: 767px) {
+  body { font-size: 13px; }
+
+  .nav-row { gap: 8px; padding: 8px 12px; }
+  .brand-sub { display: none; }
+  .brand-title { font-size: 13px; }
+  .tab { padding: 8px 8px; }
+  .tab-label { display: none; }
+  .tab-icon { font-size: 17px; }
+
+  .llm-bar { padding: 6px 12px 10px; gap: 8px; }
+  .llm-hint { display: none; }
+  .llm-select, .llm-input { min-width: 110px; font-size: 11.5px; padding: 5px 7px; }
+  .mode-btn { font-size: 11px; padding: 5px 9px; }
+
+  .section-body { padding: 12px 12px 20px; }
+  .section-inner { gap: 10px; }
+  .card-grid { grid-template-columns: 1fr; }
+
+  .panel { padding: 12px; }
+  .verdict-banner { flex-direction: column; align-items: flex-start; gap: 8px; padding: 12px; }
+  .metric-chip { min-width: 62px; padding: 4px 8px; }
+  .metric-value { font-size: 12px; }
+  .trace-meta { margin-left: 0; width: 100%; }
+  .sig-label { flex-basis: 120px; }
+  .header-icon { font-size: 24px; }
+  .header-title { font-size: 15px; }
+}
+
+/* ≤420px: LLM bar fields take full width rows */
+@media (max-width: 420px) {
+  .llm-field { width: 100%; }
+  .llm-select, .llm-input { width: 100%; flex: 1; }
+  .mode-toggle { width: 100%; }
+  .mode-btn { flex: 1; justify-content: center; }
+  .subtab-btn { font-size: 11.5px; padding: 6px 11px; }
+  .convo-avatar { display: none; }
+}
+
+/* Respect reduced motion: kill all animations */
+@media (prefers-reduced-motion: reduce) {
+  .pulse-dot, .spin, .hitl-panel, .diagram-edge.edge-active path { animation: none !important; }
+  * { transition: none !important; }
+}
